@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".RegisterFragment">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textSize="@dimen/fontsizetitle"
+        android:layout_marginTop="@dimen/margin1"
+        android:text="@string/register" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/margin1"
+        android:layout_marginTop="@dimen/margin1"
+        android:textSize="@dimen/fontsizecontent"
+        android:text="@string/user" />
+
+
+    <EditText
+        android:id="@+id/ETXUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/margin1"
+        android:layout_marginRight="@dimen/margin1"
+        android:layout_marginTop="@dimen/margin2"
+        android:hint="@string/selectusername"
+        android:background="@drawable/roundededittext"
+        android:padding="@dimen/padding1"
+        android:textColorHint="@color/blue" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/margin1"
+        android:layout_marginTop="@dimen/margin1"
+        android:textSize="@dimen/fontsizecontent"
+        android:text="@string/password" />
+
+
+    <EditText
+        android:id="@+id/ETXPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/margin1"
+        android:layout_marginRight="@dimen/margin1"
+        android:layout_marginTop="@dimen/margin2"
+        android:hint="Ingrese contraseña"
+        android:inputType="textPassword"
+        android:background="@drawable/roundededittext"
+        android:padding="@dimen/padding1"
+        android:textColorHint="@color/blue" />
+
+
+    <Button
+        android:id="@+id/BTNAceptar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/margin1"
+        android:layout_marginRight="@dimen/margin1"
+        android:layout_marginTop="@dimen/margin1"
+        android:text="Aceptar"
+        android:textSize="@dimen/fontsizebutton"
+        android:background="@drawable/roundbutton" />
+</LinearLayout>
+

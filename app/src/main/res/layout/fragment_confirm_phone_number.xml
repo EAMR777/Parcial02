@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollConfirmPhone"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".FragmentConfirmPhoneNumber">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/margin1">
+
+        <TextView
+            android:id="@+id/TXVConfirmPhoneTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Confirmar Numero"
+            android:textSize="@dimen/fontsizetitle"
+            android:layout_marginTop="@dimen/margininitial"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin2"
+            android:text="Número de teléfono"
+            android:textSize="@dimen/fontsizecontent" />
+
+        <EditText
+            android:id="@+id/ETXPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin2"
+            android:hint="Inserte su numero de telefono"
+            android:background="@drawable/roundededittext"
+            android:padding="@dimen/padding1"
+            android:inputType="phone"
+            android:textColorHint="@color/blue" />
+
+
+        <Button
+            android:id="@+id/BTNSendCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin1"
+            android:text="Enviar código"
+            android:textSize="@dimen/fontsizebutton"
+            android:background="@drawable/roundbutton"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin2"
+            android:text="Código de verificación"
+            android:textSize="@dimen/fontsizecontent" />
+
+        <EditText
+            android:id="@+id/ETXVerificationCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin2"
+            android:hint="Inserte Codigo de Verificacion"
+            android:background="@drawable/roundededittext"
+            android:padding="@dimen/padding1"
+            android:inputType="number"
+            android:maxLength="6"
+            android:textColorHint="@color/blue" />
+
+
+        <Button
+            android:id="@+id/BTNVerifyCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin1"
+            android:text="Verificar y Reenviar"
+            android:textSize="@dimen/fontsizebutton"
+            android:background="@drawable/roundbutton"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/BTNResendCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin1"
+            android:text="Reenviar codigo"
+            android:textSize="@dimen/fontsizebutton"
+            android:background="@drawable/roundededittext"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/TXVConfirmPhoneStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin2"
+            android:text=""
+            android:textSize="@dimen/fontsizecontent"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
